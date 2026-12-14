@@ -12,3 +12,5 @@ Minecraft's own files are not included. Extract `assets/minecraft/textures/gui` 
     powershell -ExecutionPolicy Bypass -File icon.ps1 -Out .\pack
 
 Delete `pack\icon.png` and zip the contents of `pack`.
+
+Modrinth link: https://modrinth.com/resourcepack/cleanermenus
